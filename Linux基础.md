@@ -167,5 +167,5 @@ node      89655 caoxueying   23u  IPv6 0xf533b4e1aacacd69      0t0  TCP *:http-a
 
 - <a href="http://mybucket-1251246104.cos.ap-beijing.myqcloud.com/bfestudy/5f067d77fd1fb6d9429062b27d0b0dce.pdf" target="_blank">《linux命令大全》.pdf</a>
 
-- <a href="https://man.linuxde.net/" target="_blank">   linux命令速查</a>
+- <a href="https://man.linuxde.net/" target="_blank">  linux命令速查</a>
 
