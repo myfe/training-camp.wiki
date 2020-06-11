@@ -16,8 +16,8 @@
 
 * [Linux基础](https://github.com/myfe/training-camp/wiki/Linux%E5%9F%BA%E7%A1%80)
 
-## 实践题目
+## 校招指南
 
-* [实践题目](https://github.com/myfe/training-camp/wiki/%E5%AE%9E%E8%B7%B5%E9%A2%98%E7%9B%AE)
+* [2020届校招生学习指南](https://github.com/myfe/training-camp/wiki/2020%E5%B1%8A%E6%A0%A1%E6%8B%9B%E7%94%9F%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97)
 
 
