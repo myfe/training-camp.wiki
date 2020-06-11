@@ -1,7 +1,7 @@
 ## React体系
 
-* [react基础]([https://github.com/myfe/training-camp/wiki/react%E5%9F%BA%E7%A1%80](https://github.com/myfe/training-camp/wiki/react基础))
-* [状态管理—唐刀]([https://github.com/myfe/training-camp/wiki/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86-%E2%80%94-%E5%94%90%E5%88%80](https://github.com/myfe/training-camp/wiki/状态管理-—-唐刀))
+* [react基础](https://github.com/myfe/training-camp/wiki/react%E5%9F%BA%E7%A1%80)
+* [状态管理—唐刀](https://github.com/myfe/training-camp/wiki/%E7%8A%B6%E6%80%81%E7%AE%A1%E7%90%86-%E2%80%94-%E5%94%90%E5%88%80)
 
 ## Node Server体系
 
@@ -10,13 +10,14 @@
 
 ## Git教程
 
-* [Git教程](https://github.com/myfe/training-camp/wiki/Git教程)
+* [Git教程](https://github.com/myfe/training-camp/wiki/Git%E6%95%99%E7%A8%8B)
 
 ## Linux基础
 
-* [Linux基础](https://github.com/myfe/training-camp/wiki/Linux基础)
+* [Linux基础](https://github.com/myfe/training-camp/wiki/Linux%E5%9F%BA%E7%A1%80)
 
 ## 实践题目
 
-* [实践题目](https://github.com/myfe/training-camp/wiki/实践题目)
+* [实践题目](https://github.com/myfe/training-camp/wiki/%E5%AE%9E%E8%B7%B5%E9%A2%98%E7%9B%AE)
+
 
