@@ -1,6 +1,6 @@
 ## 前言
 
-本文目的是简要罗列下 Node.js 中的核心概念、常用系统模块和目前公司内部使用的框架，受众是即将进入猫眼的应届毕业生，对于不熟悉 Node.js 是啥的同学可以参考下 [Node.js 简要介绍](http://doc-movie.sankuai.com/product/internship-introduction/tool)。
+本文目的是简要罗列下 Node.js 中的核心概念、常用系统模块和目前公司内部使用的框架，受众是即将进入猫眼的应届毕业生，对于不熟悉 Node.js 是啥的同学可以参考下 [Node.js - 简单介绍](https://github.com/myfe/training-camp/wiki/Node.js-%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D)。
 
 ## 框架
 
