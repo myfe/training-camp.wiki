@@ -72,7 +72,7 @@ $ vim ~/.gitconfig
 也可以直接查阅某个环境变量的设定，只要把特定的名字跟在后面即可，像这样：
 ```
 $ git config user.name
-runoob
+zhangsan
 ```
 
 ## 3. Git 工作流程
