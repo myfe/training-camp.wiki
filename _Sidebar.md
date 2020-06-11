@@ -5,8 +5,8 @@
 
 ## Node Server体系
 
-* [Node.js-入门教程](https://github.com/myfe/training-camp/wiki/Node.js-%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)
 * [Node.js-简单介绍](https://github.com/myfe/training-camp/wiki/Node.js-%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D)
+* [Node.js-入门教程](https://github.com/myfe/training-camp/wiki/Node.js-%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B)
 
 ## Git教程
 
