@@ -8,11 +8,6 @@ Git 各平台安装包下载地址为：http://git-scm.com/downloads
 
 安装包下载地址：https://gitforwindows.org/
 
-Windows 上安装 Git
-
-
-![image](https://www.runoob.com/wp-content/uploads/2015/02/20140127131250906)
-
 完成安装之后，就可以使用命令行的 git 工具（已经自带了 ssh 客户端）了，另外还有一个图形界面的 Git 项目管理工具。
 
 在开始菜单里找到"Git"->"Git Bash"，会弹出 Git 命令窗口，你可以在该窗口进行 Git 操作。
