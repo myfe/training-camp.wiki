@@ -26,4 +26,4 @@
 
 ### 校招指南
 
-* [2020届校招生学习指南](https://github.com/myfe/training-camp/wiki/2020%E5%B1%8A%E6%A0%A1%E6%8B%9B%E7%94%9F%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97)
+* [2021届校招生学习指南](https://github.com/myfe/training-camp/wiki/2020%E5%B1%8A%E6%A0%A1%E6%8B%9B%E7%94%9F%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97)
